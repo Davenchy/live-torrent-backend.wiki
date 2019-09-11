@@ -8,6 +8,8 @@
 
     - [Developers](https://github.com/Davenchy/live-torrent-backend/wiki/How-to-use#for-developers)
 
+    - [Express.js Middle Ware](https://github.com/Davenchy/live-torrent-backend/wiki/How-to-use#use-as-an-expressjs-middleware)
+
 - [Torrent API](https://github.com/Davenchy/live-torrent-backend/wiki/Torrent-API)
 
     - [Methods](https://github.com/Davenchy/live-torrent-backend/wiki/Torrent-API#methods)
