@@ -1,5 +1,7 @@
 The Endpoint -> `/torrent`
 
+> Based on the __webtorrent__ project
+
 - Use Torrent API in 3 easy steps
 
 1. select method [more](#Methods)
