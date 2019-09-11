@@ -1,5 +1,7 @@
 # Menu
 
+- [Home](https://github.com/Davenchy/live-torrent-backend/wiki)
+
 - [How to use](https://github.com/Davenchy/live-torrent-backend/wiki/How-to-use)
 
     - [Environment Variables](https://github.com/Davenchy/live-torrent-backend/wiki/How-to-use#environment-variables)
