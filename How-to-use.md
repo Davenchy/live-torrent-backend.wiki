@@ -22,3 +22,28 @@
 - Then start the dev server `npm run dev`
 
 > Note: The same env vars are applied
+
+## Use as an express.js middleware
+
+```javascript
+const app = require("express")();
+const liveTorrentBackend = require("live-torrent-backend");
+
+app.use(liveTorrentBackend());
+
+app.listen(3000, () => console.log("server is running on port 3000"));
+```
+
+> Note: The same OSUA env var is applied
+
+- by default the server using the next middle wares:
+
+. cors
+
+. morgan
+
+. body-parser
+
+- Note you can display them by the next line of code:
+
+`app.use(liveTorrentBackend(true));`
