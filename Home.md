@@ -4,10 +4,10 @@ This project is the backend for the [live torrent](https://github.com/Davenchy/l
 
 Search, explore and download torrent files online.
 
-- [How to use](../How-to-use)
+- [How to use](https://github.com/Davenchy/live-torrent-backend/wiki/How-to-use)
 
-- [Torrent API](../Torrent-API)
+- [Torrent API](https://github.com/Davenchy/live-torrent-backend/wiki/Torrent-API)
 
-- [Search API](../Search-API)
+- [Search API](https://github.com/Davenchy/live-torrent-backend/wiki/Search-API)
 
-- [Captions API](../Captions-API)
+- [Captions API](https://github.com/Davenchy/live-torrent-backend/wiki/Captions-API)
