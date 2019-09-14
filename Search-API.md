@@ -2,7 +2,7 @@ End point -> `/search`
 
 | Method | path              | query                                                                  |
 | ------ | ----------------- | ---------------------------------------------------------------------- |
-| GET    | /search           | query[required], provider, category[default="All"], limit[default=100] |
+| GET    | /search           | query, [provider="All"], [category="All"], [limit=100] |
 | GET    | /search/providers |
 
 > if no provider specified then will search using all providers [takes too long time]
@@ -10,18 +10,21 @@ End point -> `/search`
 # Provider Object
 
 ```javascript
-{
-  "name": "ExtraTorrent",
-  "categories": [
-    "All",
-    "Movies",
-    "TV",
-    "Music",
-    "Apps",
-    "Anime",
-    "Books"
-  ]
-}
+[
+ {
+   "name": "ExtraTorrent",
+   "categories": [
+     "All",
+     "Movies",
+     "TV",
+     "Music",
+     "Apps",
+     "Anime",
+     "Books"
+   ]
+ },
+ ...
+]
 ```
 
 # Search Results
