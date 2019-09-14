@@ -191,9 +191,9 @@ OR
 
 ### Get torrent info
 
-| Method | path                    | query                |
-| ------ | ----------------------- | -------------------- |
-| GET    | /torrent/info           | torrentId [required] |
+| Method | path                    | query     |
+| ------ | ----------------------- | --------- |
+| GET    | /torrent/info           | torrentId |
 | GET    | /torrent/info/:infoHash |
 
 response:
@@ -229,10 +229,10 @@ The File Object:
 
 ### Serving Files
 
-| Method | path                                             | query                 |
-| ------ | ------------------------------------------------ | --------------------- |
-| GET    | /torrent/serve/:infoHash                         | fileIndex or filePath |
-| GET    | /torrent/serve/:infoHash/{fileIndex or filePath} |                       |
+| Method | path                                             | query                             |
+| ------ | ------------------------------------------------ | --------------------------------- |
+| GET    | /torrent/serve/:infoHash                         | fileIndex or filePath or fileType |
+| GET    | /torrent/serve/:infoHash/{fileIndex or filePath or fileType starts with ':'} | |
 
 > supports ranges
 
@@ -241,11 +241,11 @@ The File Object:
 > Note this is a **BETA** version
 > It doesn't support ranges or download resume and sometimes download fails
 
-| Method | path                                    | query                                                      | Desc                                                                                                                                                                    |
-| ------ | --------------------------------------- | ---------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| GET    | /torrent/download/                      | torrentId [required], fullPath [default=true]              | download all the files                                                                                                                                                  |
-| GET    | /torrent/download/:infoHash             | fullPath [default=true]                                    | download all the files                                                                                                                                                  |
-| GET    | /torrent/download/:infoHash/{selectors} | filePath or fileIndex or fileType, fullPath [default=true] | you can add selectors [file index or file path or file type separated with a comma] as much as you need or use fileType to download all files with a specific file type |
+| Method | path | query | Desc |
+| ------ | ---- | ----- | ---- |
+| GET | /torrent/download/ | torrentId, [fullPath=true] | download all the files |
+| GET | /torrent/download/:infoHash | [fullPath=true] | download all the files |
+| GET | /torrent/download/:infoHash/{selectors} | [filePath], [fileIndex], [fileType], [fullPath=true] | you can add selectors [file index or file path or file type separated with a comma] as much as you need or use fileType to download all files with a specific file type or don't use any selectors to download every thing |
 
 examples on file types:
 
@@ -257,16 +257,16 @@ examples on file types:
 
 ### Download torrent as playlist [.m3u]
 
-| Method | path                        | query                |
-| ------ | --------------------------- | -------------------- |
-| GET    | /torrent/playlist           | torrentId [required] |
+| Method | path                        | query     |
+| ------ | --------------------------- | --------- |
+| GET    | /torrent/playlist           | torrentId |
 | GET    | /torrent/playlist/:infoHash |
 
 > NOTE: you can use selectors too
 
 ### Download torrent file [.torrent]
 
-| Method | path                   | query                |
-| ------ | ---------------------- | -------------------- |
-| GET    | /torrentFile           | torrentId [required] |
+| Method | path                   | query     |
+| ------ | ---------------------- | --------- |
+| GET    | /torrentFile           | torrentId |
 | GET    | /torrentFile/:infoHash |
