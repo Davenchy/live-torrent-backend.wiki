@@ -1,8 +1,16 @@
-| Method | path             | query                                       | desc                                     |
-| ------ | ---------------- | ------------------------------------------- | ---------------------------------------- |
-| GET    | /captions/search | query, lang, limit, imdbid, season, episode | for more info check opensubtitle.org api |
+| Method | path | query |
+| ------ | ---- | ----- |
+| GET | /captions/search | query, [lang="all"], [limit="best"], [imdbid], [season], [episode] |
 
-> Based on OpenSubtitles.org
+> Based on [OpenSubtitles.org](https://www.npmjs.com/package/opensubtitles-api)
+
+__Lang__ query is a [3 letters langcode](http://www.loc.gov/standards/iso639-2/php/code_list.php) (ISO 639-2 based)
+
+> You will need to assign a opensubtitles user agent to the env var __OSUA__
+
+for more (docs)[https://trac.opensubtitles.org/projects/opensubtitles]
+
+- Caption Object Example:
 
 ```javascript
 {
