@@ -196,6 +196,8 @@ OR
 | GET    | /torrent/info           | torrentId |
 | GET    | /torrent/info/:infoHash |
 
+> Content-Type: `application/json`
+
 response:
 
 ```javascript
@@ -234,6 +236,8 @@ The File Object:
 | GET    | /torrent/serve/:infoHash                         | fileIndex or filePath or fileType |
 | GET    | /torrent/serve/:infoHash/{fileIndex or filePath or fileType starts with ':'} | |
 
+> Content-Type: depends on selected file type
+
 > supports ranges
 
 ### Download torrent as zip archive
@@ -246,6 +250,8 @@ The File Object:
 | GET | /torrent/download/ | torrentId, [fullPath=true] | download all the files |
 | GET | /torrent/download/:infoHash | [fullPath=true] | download all the files |
 | GET | /torrent/download/:infoHash/{selectors} | [filePath], [fileIndex], [fileType], [fullPath=true] | you can add selectors [file index or file path or file type separated with a comma] as much as you need or use fileType to download all files with a specific file type or don't use any selectors to download every thing |
+
+> Content-Type: `application/zip`
 
 examples on file types:
 
@@ -262,11 +268,15 @@ examples on file types:
 | GET    | /torrent/playlist           | torrentId |
 | GET    | /torrent/playlist/:infoHash |
 
+> Content-Type: `application/mpegurl`
+
 > NOTE: you can use selectors too
 
 ### Download torrent file [.torrent]
 
 | Method | path                   | query     |
 | ------ | ---------------------- | --------- |
-| GET    | /torrentFile           | torrentId |
-| GET    | /torrentFile/:infoHash |
+| GET    | /torrentfile           | torrentId |
+| GET    | /torrentfile/:infoHash |
+
+> Content-Type: `application/x-bittorrent`
