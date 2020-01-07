@@ -7,7 +7,7 @@
 | PORT | 3000               | server listening port        |
 | OSUA | TemporaryUserAgent | Opensubtitles.org User Agent |
 
-for more information about the OpenSubtitles.org api user agent from (here)[https://trac.opensubtitles.org/projects/opensubtitles/wiki/DevReadFirst]
+for more information about the OpenSubtitles.org api user agent from [here](https://trac.opensubtitles.org/projects/opensubtitles/wiki/DevReadFirst)
 
 # Use As A User
 
