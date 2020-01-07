@@ -16,13 +16,13 @@ The Endpoint -> `/torrent`
 
 2. [serve](#Serving-Files) `Serve file from inside the torrent`
 
-3. [download](#Download-torrent-as-zip-archive) `Download(.zip) all the files or some of them`
-
 4. [playlist](#Download-torrent-as-playlist-m3u) `Download(.m3u) playlist file for all the files or some of them`
 
 5. [torrentfile](#Download-torrent-file-torrent) `Download(.torrent) file`
 
 [more information](#Tables)
+
+[Aliases](#Aliases)
 
 ## Torrent ID
 
@@ -163,18 +163,6 @@ OR
 
 `/torrent/info/08ada5a7a6183aae1e09d831df6748d566095a10/Sintel.en.srt,Sintel.mp4,poster.jpg`
 
-- Download all (.srt) files in torrent as a (.zip) file
-
-`/torrent/download/08ada5a7a6183aae1e09d831df6748d566095a10/:.srt`
-
-OR
-
-`/torrent/download/08ada5a7a6183aae1e09d831df6748d566095a10?fileType=.srt`
-
-OR
-
-`/torrent/download?torrentId=08ada5a7a6183aae1e09d831df6748d566095a10&fileType=.srt`
-
 - Download playlist (.m3u)
 
 `/torrent/playlist/08ada5a7a6183aae1e09d831df6748d566095a10`
@@ -240,27 +228,6 @@ The File Object:
 
 > supports ranges
 
-### Download torrent as zip archive
-
-> Note this is a **BETA** version
-> It doesn't support ranges or download resume and sometimes download fails
-
-| Method | path | query | Desc |
-| ------ | ---- | ----- | ---- |
-| GET | /torrent/download/ | torrentId, [fullPath=true] | download all the files |
-| GET | /torrent/download/:infoHash | [fullPath=true] | download all the files |
-| GET | /torrent/download/:infoHash/{selectors} | [filePath], [fileIndex], [fileType], [fullPath=true] | you can add selectors [file index or file path or file type separated with a comma] as much as you need or use fileType to download all files with a specific file type or don't use any selectors to download every thing |
-
-> Content-Type: `application/zip`
-
-examples on file types:
-
-`/torrent/download?torrentId={...}&fileType=video`
-
-`/torrent/download/:infoHash/fileType=.vtt`
-
-`/torrent/download/:infoHash/fileType=.mp3`
-
 ### Download torrent as playlist [.m3u]
 
 | Method | path                        | query     |
@@ -280,3 +247,12 @@ examples on file types:
 | GET    | /torrentfile/:infoHash |
 
 > Content-Type: `application/x-bittorrent`
+
+### Aliases
+
+| Method      | Alias |
+| ----------- | ----- |
+| serve       | s     |
+| info        | i     |
+| playlist    | pl    |
+| torrentfile | tf    |
