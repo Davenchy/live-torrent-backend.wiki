@@ -43,3 +43,5 @@
     - [Search Results](https://github.com/Davenchy/live-torrent-backend/wiki/Search-API#search-results)
 
 - [Captions API](https://github.com/Davenchy/live-torrent-backend/wiki/Captions-API)
+
+- [Docker](https://github.com/Davenchy/live-torrent-backend/wiki/Docker)
