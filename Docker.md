@@ -1,6 +1,6 @@
 # Docker
 
-- Docker repo: `live-torrent-backend`
+- Docker repo: `davenchy/live-torrent-backend`
 
 - Container's exported port: 3000
 
