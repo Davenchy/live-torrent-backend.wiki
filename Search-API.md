@@ -4,12 +4,12 @@
 
 - Queries
 
-| query    | type   | alias | default | description                                  | examples     |
-|----------|--------|-------|---------|----------------------------------------------|--------------|
-| query    | string | q     |         | keyword to be used in the search             | YTS          |
-| provider | string | p     | All     | supported torrent tracker name as a provider | ExtraTorrent |
-| category | string | c     | All     | supported category name                      | Movies       |
-| limit    | number | l     | 10      | limit search results to a number             | 100          |
+| query    | type   | alias | required | default | description                                  | examples     |
+|----------|--------|-------|----------|---------|----------------------------------------------|--------------|
+| query    | string | q     | true     |         | keyword to be used in the search             | YTS          |
+| provider | string | p     | false    | All     | supported torrent tracker name as a provider | ExtraTorrent |
+| category | string | c     | false    | All     | supported category name                      | Movies       |
+| limit    | number | l     | false    | 10      | limit search results to a number             | 100          |
 
 ## Search Results
 
