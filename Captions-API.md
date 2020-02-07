@@ -5,6 +5,7 @@
 - Queries:
 
 | query   | type          | required | default | alias | description                        | example  |
+|---------|---------------|----------|---------|-------|------------------------------------|----------|
 | query   | string        | true     |         | q     | keyword to be used in the search   | shazam   |
 | lang    | string        | false    | all     | ln    | language id of captions            | ara      |
 | limit   | number/string | false    | best    | l     | limit results for quaily or number | best     |
