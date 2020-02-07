@@ -36,6 +36,8 @@
 
     - [Download Torrent Method](https://github.com/Davenchy/live-torrent-backend/wiki/Torrent-API#download-torrent-file-torrent)
 
+    - [Aliases](https://github.com/Davenchy/live-torrent-backend/wiki/Torrent-API#aliases)
+
 - [Search API](https://github.com/Davenchy/live-torrent-backend/wiki/Search-API)
 
     - [Provider Object](https://github.com/Davenchy/live-torrent-backend/wiki/Search-API#end-point---searchproviders)
