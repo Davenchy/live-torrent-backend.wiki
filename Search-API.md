@@ -1,33 +1,17 @@
-End point -> `/search`
+# End point -> `/search`
 
-| Method | path              | query                                                                  |
-| ------ | ----------------- | ---------------------------------------------------------------------- |
-| GET    | /search           | query, [provider="All"], [category="All"], [limit=100] |
-| GET    | /search/providers |
+- Method: `GET`
 
-> if no provider specified then will search using all providers [takes too long time]
+- Queries
 
-# Provider Object
+| query    | type   | alias | default | description                                  | examples     |
+|----------|--------|-------|---------|----------------------------------------------|--------------|
+| query    | string | q     |         | keyword to be used in the search             | YTS          |
+| provider | string | p     | All     | supported torrent tracker name as a provider | ExtraTorrent |
+| category | string | c     | All     | supported category name                      | Movies       |
+| limit    | number | l     | 10      | limit search results to a number             | 100          |
 
-```javascript
-[
- {
-   "name": "ExtraTorrent",
-   "categories": [
-     "All",
-     "Movies",
-     "TV",
-     "Music",
-     "Apps",
-     "Anime",
-     "Books"
-   ]
- },
- ...
-]
-```
-
-# Search Results
+## Search Results
 
 results for `http://live-torrent.herokuapp.com/api/search?query=shazam&provider=ExtraTorrent&limit=1`
 
@@ -47,4 +31,28 @@ results for `http://live-torrent.herokuapp.com/api/search?query=shazam&provider=
 ]
 ```
 
-> Note: sometimes result objects be different from provider to another
+> Note: sometimes result object keys be different from provider to another
+
+----
+
+# End point -> `/search/providers`
+
+- Method: `GET`
+
+```javascript
+[
+ {
+   "name": "ExtraTorrent",
+   "categories": [
+     "All",
+     "Movies",
+     "TV",
+     "Music",
+     "Apps",
+     "Anime",
+     "Books"
+   ]
+ },
+ ...
+]
+```
