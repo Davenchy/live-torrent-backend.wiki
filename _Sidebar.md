@@ -38,7 +38,7 @@
 
 - [Search API](https://github.com/Davenchy/live-torrent-backend/wiki/Search-API)
 
-    - [Provider Object](https://github.com/Davenchy/live-torrent-backend/wiki/Search-API#provider-object)
+    - [Provider Object](https://github.com/Davenchy/live-torrent-backend/wiki/Search-API#end-point---searchproviders)
 
     - [Search Results](https://github.com/Davenchy/live-torrent-backend/wiki/Search-API#search-results)
 
