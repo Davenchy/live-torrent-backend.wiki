@@ -6,6 +6,8 @@ Search, explore and download torrent files online.
 
 - [How to use](https://github.com/Davenchy/live-torrent-backend/wiki/How-to-use)
 
+- [CLI](https://github.com/Davenchy/live-torrent-backend/wiki/CLI)
+
 - [Torrent API](https://github.com/Davenchy/live-torrent-backend/wiki/Torrent-API)
 
 - [Search API](https://github.com/Davenchy/live-torrent-backend/wiki/Search-API)
