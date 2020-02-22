@@ -10,4 +10,4 @@
 
 `live-torrent [--port 8080] [--clusters 1] [--full-core-clusters false]`
 
-> Note: to terminate clusters kill the main process with the 'SIGUSR2' signal
+> Note: to terminate clusters kill the main process
