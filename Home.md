@@ -1,5 +1,7 @@
 Welcome to the live-torrent-backend wiki!
 
+> Very Important: This documentation is out of date.
+
 This project is the backend for the [live torrent](https://github.com/Davenchy/live-torrent) project.
 
 Search, explore and download torrent files online.
